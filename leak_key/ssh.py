@@ -113,7 +113,9 @@ def is_public_host(host: str) -> bool:
     if host.endswith((".local", ".lan", ".internal", ".example", ".invalid")):
         return False
     # Avoid obvious placeholders (but keep myserver.com etc — validator prunes)
-    if any(x in host for x in ("example.com", "example.org", "example.net", "yourserver", "placeholder")):
+    if any(x in host for x in ("example.com", "example.org", "example.net",
+                                "yourserver", "placeholder", "foo.com", "bar.com",
+                                "test.com", "your-domain", "myserver.com", "mydomain.com")):
         return False
     return True
 
@@ -230,10 +232,15 @@ def _try_connect(cred: SshCred, username: str, timeout: int, paramiko) -> tuple[
         else:
             import io
             pkey = None
-            for loader in (paramiko.Ed25519Key.from_private_key,
-                           paramiko.RSAKey.from_private_key,
-                           paramiko.ECDSAKey.from_private_key,
-                           paramiko.DSSKey.from_private_key):
+            # DSSKey was removed in paramiko 5.x; use getattr so older
+            # versions still work and newer ones don't AttributeError.
+            loaders = [paramiko.Ed25519Key.from_private_key,
+                       paramiko.RSAKey.from_private_key,
+                       paramiko.ECDSAKey.from_private_key]
+            dss = getattr(paramiko, "DSSKey", None)
+            if dss is not None:
+                loaders.append(dss.from_private_key)
+            for loader in loaders:
                 try:
                     pkey = loader(io.StringIO(cred.secret))
                     break
