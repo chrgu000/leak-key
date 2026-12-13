@@ -142,6 +142,7 @@ def run_ssh_search(
     queries: list[str] | None = None,
     max_results_per_query: int = 100,
     max_files_to_fetch: int = 400,
+    recent_days: int = 0,
     dry_run: bool = False,
 ) -> dict[str, int]:
     """Search GitHub for SSH credentials, fetch full files, extract, store.
@@ -149,11 +150,19 @@ def run_ssh_search(
     Unlike the LLM-key pipeline, we must fetch the FULL file content because
     private keys are multi-line and env vars need surrounding context. Search
     fragments alone are not enough.
+
+    ``recent_days`` > 0 filters out repos whose last push is older than N days
+    (a heuristic for "still-active" repos, which are more likely to hold live
+    credentials). This uses the cheap core API (repo metadata), not search.
     """
     queries = queries or SSH_QUERIES
-    summary = {"queries": len(queries), "items": 0, "files_fetched": 0, "new_creds": 0}
+    summary: dict[str, int] = {
+        "queries": len(queries), "items": 0, "files_collected": 0,
+        "dropped_by_recency": 0, "files_fetched": 0, "new_creds": 0,
+    }
 
-    # Collect unique file references across all queries.
+    # Collect unique file references across all queries. The cap is applied
+    # AFTER recency filtering, so we collect everything first.
     seen_files: set[str] = set()
     file_refs: list[tuple[str, str, str]] = []  # (repo_full_name, blob_sha, path)
 
@@ -176,12 +185,29 @@ def run_ssh_search(
                 continue
             seen_files.add(ref)
             file_refs.append((repo, sha, path))
-            if len(file_refs) >= max_files_to_fetch:
-                break
-        if len(file_refs) >= max_files_to_fetch:
-            break
 
-    log.info("Unique files to fetch: %d", len(file_refs))
+    summary["files_collected"] = len(file_refs)
+    log.info("Unique files collected: %d", len(file_refs))
+
+    # Recency filter: use FILE-level last-commit date, not repo-level
+    # pushed_at. A repo can be pushed today while its credential file is
+    # 4 years old (verified: James4Ever0/notes pushed today, file from 2022).
+    # Unknown (fetch failed) files are kept — we don't want to drop them.
+    if recent_days > 0:
+        cutoff = time.time() - recent_days * 86400
+        kept: list[tuple[str, str, str]] = []
+        for repo, sha, path in file_refs:
+            ts = client.get_file_last_commit_ts(repo, path)
+            if ts is None or ts >= cutoff:
+                kept.append((repo, sha, path))
+        summary["dropped_by_recency"] = len(file_refs) - len(kept)
+        log.info("Recency filter (last %d days, file-level): kept %d, dropped %d",
+                 recent_days, len(kept), summary["dropped_by_recency"])
+        file_refs = kept
+
+    # Cap the number of files we'll actually fetch.
+    file_refs = file_refs[:max_files_to_fetch]
+    log.info("Files to fetch: %d", len(file_refs))
 
     if dry_run:
         summary["files_fetched"] = len(file_refs)

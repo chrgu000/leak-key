@@ -119,6 +119,7 @@ def cmd_ssh_search(args: argparse.Namespace) -> int:
             client, db,
             max_results_per_query=args.limit,
             max_files_to_fetch=args.max_files,
+            recent_days=args.recent_days,
             dry_run=args.dry_run,
         )
         print(json.dumps(summary, indent=2, ensure_ascii=False))
@@ -186,6 +187,8 @@ def build_parser() -> argparse.ArgumentParser:
     sp = sub.add_parser("ssh-search", help="Search GitHub for SSH credentials (sshpass/keys/env).")
     sp.add_argument("--limit", type=int, default=100, help="Max results per query.")
     sp.add_argument("--max-files", type=int, default=400, help="Max files to fetch full content.")
+    sp.add_argument("--recent-days", type=int, default=0,
+                    help="Only keep repos pushed within N days (0 = no filter).")
     sp.add_argument("--db", default="data/keys.db")
     sp.add_argument("--dry-run", action="store_true")
     sp.set_defaults(func=cmd_ssh_search)

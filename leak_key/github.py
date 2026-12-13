@@ -170,6 +170,53 @@ class GitHubClient:
             log.debug("blob fetch failed: %s", e)
         return ""
 
+    # ---- repository metadata (for pushed_at / recency filtering) -------------
+    def get_repo_pushed_at(self, repo_full_name: str) -> float | None:
+        """Return the repo's last-push unix timestamp, or None on failure.
+
+        Core API call (5000/hr), cheap. Used to filter for recently-active repos.
+        """
+        try:
+            resp = self._get(f"{API}/repos/{repo_full_name}")
+            if resp.status_code == 200:
+                pushed = resp.json().get("pushed_at")
+                if pushed:
+                    # ISO 8601 -> unix timestamp
+                    from datetime import datetime
+                    return datetime.fromisoformat(pushed.replace("Z", "+00:00")).timestamp()
+            else:
+                log.debug("repo fetch %s returned %s", repo_full_name, resp.status_code)
+        except GitHubError as e:
+            log.debug("repo fetch failed: %s", e)
+        except Exception as e:  # noqa: BLE001
+            log.debug("repo parse failed for %s: %s", repo_full_name, e)
+        return None
+
+    def get_file_last_commit_ts(self, repo_full_name: str, path: str) -> float | None:
+        """Return the file's last-commit unix timestamp, or None on failure.
+
+        Uses the commits API filtered by path. This is the FILE-level recency,
+        which is far more accurate than the repo-level pushed_at (a repo can be
+        active while the credential file is years old).
+        """
+        try:
+            resp = self._get(f"{API}/repos/{repo_full_name}/commits",
+                             params={"path": path, "per_page": 1})
+            if resp.status_code == 200:
+                commits = resp.json()
+                if commits:
+                    date = commits[0].get("commit", {}).get("committer", {}).get("date")
+                    if date:
+                        from datetime import datetime
+                        return datetime.fromisoformat(date.replace("Z", "+00:00")).timestamp()
+            else:
+                log.debug("commits fetch %s returned %s", repo_full_name, resp.status_code)
+        except GitHubError as e:
+            log.debug("commits fetch failed: %s", e)
+        except Exception as e:  # noqa: BLE001
+            log.debug("commits parse failed for %s/%s: %s", repo_full_name, path, e)
+        return None
+
     # ---- generic search (repos / issues / users) ---------------------------
     def search(self, kind: str, query: str, per_page: int = 30, max_pages: int = 1) -> list[dict[str, Any]]:
         """Generic search for repos/issues/users. kind in {repositories, issues, users}."""

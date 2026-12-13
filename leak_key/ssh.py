@@ -61,7 +61,8 @@ USER_HOST_RE = re.compile(r"""(\w+)@([\w.\-]+)""")
 PLACEHOLDER_USERNAMES = {"", "user", "username", "your_user", "youruser", "xxx", "todo", "example"}
 PLACEHOLDER_PASSWORDS = {
     "password", "yourpassword", "your_password", "pass", "passwd", "pwd",
-    "secret", "changeme", "example", "test", "123456", "admin", "root",
+    "secret", "changeme", "change-me", "change_me", "example", "test",
+    "123456", "admin", "root",
     "xxx", "todo", "placeholder", "$password", "$pass", "${password}",
     "{}", "[]", "()", "none", "null", "nil", "empty", "value", "key",
 }
@@ -109,7 +110,7 @@ def is_public_host(host: str) -> bool:
     # Domain: must look like a real FQDN (not a placeholder)
     if not re.match(r"^[\w\-]+(\.[\w\-]+)+$", host):
         return False
-    if host.endswith((".local", ".lan", ".internal")):
+    if host.endswith((".local", ".lan", ".internal", ".example", ".invalid")):
         return False
     # Avoid obvious placeholders (but keep myserver.com etc — validator prunes)
     if any(x in host for x in ("example.com", "example.org", "example.net", "yourserver", "placeholder")):

@@ -81,3 +81,29 @@ cp .env.example .env   # 填入 GITHUB_TOKEN
 
 **结论**：OpenAI / Anthropic 的泄露 key 基本都被 revoke 了，只有 Gemini 有产出（因为 Google 封得慢 + 有免费额度）。
 C 方案的本质就是"搜得多 + 验证狠"，活下来的就是赚到的。
+
+## SSH 凭据发现（2026-12-13）
+
+同一套思路用于发现泄露的 SSH 服务器凭据（密码/私钥），目标是找到可用的中转/跳板机。
+
+- 搜索 9 个查询（`sshpass`、私钥头、`SSH_PASSWORD` 等），**必须拉取完整文件**（搜索片段是截断的，私钥是多行的）。
+- 提取凭据后过滤占位符（`change-me`、`password`、`*.example` 域名、私网 IP 等）。
+- 验证用 paramiko 真实连接 + 用户名猜测（root/ubuntu/admin/… 最多 4 次尝试）；成功的用户名记录在 `detail` 字段，不改 `username`（fingerprint 基于 username）。
+- 凭据存 `ssh_creds` 表（fingerprint 主键），与 LLM key 表分开。
+
+### 新鲜度过滤（重要教训）
+
+`--recent-days N` 按文件级最后提交时间过滤（`/repos/{o}/{r}/commits?path=...&per_page=1`）。
+
+**仓库级 `pushed_at` 完全无效**：实测 `James4Ever0/notes` 仓库今天刚推送过，但其中的凭据文件是 **1577 天前**（2022 年）提交的。仓库活跃 ≠ 凭据新鲜。
+
+```bash
+# 只搜 90 天内有文件级提交的文件
+.venv/bin/python -m leak_key ssh-search --recent-days 90 --db data/test_ssh.db
+
+# 验证
+.venv/bin/python -m leak_key ssh-validate --db data/test_ssh.db
+
+# 查看
+.venv/bin/python -m leak_key ssh-list --db data/test_ssh.db
+```
