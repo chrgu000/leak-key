@@ -153,6 +153,23 @@ class GitHubClient:
             return resp
         raise GitHubError(f"Giving up on {url} after retries")
 
+    # ---- fetch full file content (for SSH / multi-line secrets) -------------
+    def fetch_blob(self, repo_full_name: str, blob_sha: str) -> str:
+        """Fetch the full content of a file blob. Returns '' on failure.
+
+        Uses the blob API with the raw media type. This is a *core* API call
+        (5000/hr), not a search call, so it's cheap.
+        """
+        url = f"{API}/repos/{repo_full_name}/git/blobs/{blob_sha}"
+        try:
+            resp = self._get_with_headers(url, {}, {"Accept": "application/vnd.github.raw"})
+            if resp.status_code == 200:
+                return resp.text
+            log.debug("blob fetch %s returned %s", url, resp.status_code)
+        except GitHubError as e:
+            log.debug("blob fetch failed: %s", e)
+        return ""
+
     # ---- generic search (repos / issues / users) ---------------------------
     def search(self, kind: str, query: str, per_page: int = 30, max_pages: int = 1) -> list[dict[str, Any]]:
         """Generic search for repos/issues/users. kind in {repositories, issues, users}."""

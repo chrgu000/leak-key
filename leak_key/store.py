@@ -34,6 +34,22 @@ CREATE TABLE IF NOT EXISTS keys (
 );
 CREATE INDEX IF NOT EXISTS idx_keys_status ON keys(status);
 CREATE INDEX IF NOT EXISTS idx_keys_provider ON keys(provider);
+
+CREATE TABLE IF NOT EXISTS ssh_creds (
+    fingerprint TEXT PRIMARY KEY,
+    host        TEXT NOT NULL,
+    port        INTEGER NOT NULL DEFAULT 22,
+    username    TEXT NOT NULL DEFAULT '',
+    cred_type   TEXT NOT NULL DEFAULT 'password',
+    secret      TEXT NOT NULL,
+    source      TEXT NOT NULL DEFAULT '',
+    status      TEXT NOT NULL DEFAULT 'pending',
+    detail      TEXT NOT NULL DEFAULT '',
+    first_seen  REAL NOT NULL,
+    last_seen   REAL NOT NULL,
+    hits        INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS idx_ssh_status ON ssh_creds(status);
 """
 
 
@@ -122,3 +138,52 @@ class Store:
     def export_valid_keys(self, provider: str | None = None) -> list[str]:
         rows = self.get_valid(provider)
         return [r["key"] for r in rows]
+
+    # ---- SSH credentials ----------------------------------------------------
+    def upsert_ssh_cred(self, cred) -> bool:
+        """Insert an SSH credential as pending. Returns True if newly inserted.
+
+        ``cred`` is an ssh.SshCred.
+        """
+        now = time.time()
+        cur = self.conn.execute(
+            "INSERT OR IGNORE INTO ssh_creds "
+            "(fingerprint, host, port, username, cred_type, secret, source, first_seen, last_seen) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (cred.fingerprint(), cred.host, cred.port, cred.username,
+             cred.cred_type, cred.secret, cred.source, now, now),
+        )
+        self.conn.commit()
+        return cur.rowcount > 0
+
+    def get_pending_ssh(self, limit: int = 100) -> list[sqlite3.Row]:
+        cur = self.conn.execute(
+            "SELECT * FROM ssh_creds WHERE status='pending' ORDER BY first_seen ASC LIMIT ?",
+            (limit,),
+        )
+        return cur.fetchall()
+
+    def record_ssh_validation(self, cred) -> None:
+        """Update an SSH credential with a validation result."""
+        now = time.time()
+        hits = 1 if cred.status == "valid" else 0
+        self.conn.execute(
+            "UPDATE ssh_creds SET status=?, detail=?, last_seen=?, hits=hits+? WHERE fingerprint=?",
+            (cred.status, cred.detail, now, hits, cred.fingerprint()),
+        )
+        self.conn.commit()
+
+    def get_valid_ssh(self) -> list[sqlite3.Row]:
+        cur = self.conn.execute(
+            "SELECT * FROM ssh_creds WHERE status='valid' ORDER BY last_seen DESC"
+        )
+        return cur.fetchall()
+
+    def ssh_stats(self) -> dict[str, object]:
+        out: dict[str, object] = {}
+        cur = self.conn.execute("SELECT status, COUNT(*) c FROM ssh_creds GROUP BY status")
+        for row in cur:
+            out[row["status"]] = row["c"]
+        cur = self.conn.execute("SELECT COUNT(*) c FROM ssh_creds")
+        out["total"] = cur.fetchone()["c"]
+        return out

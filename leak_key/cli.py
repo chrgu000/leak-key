@@ -6,6 +6,9 @@ Usage examples:
   python -m leak_key validate --limit 50
   python -m leak_key stats
   python -m leak_key export --provider gemini --out keys.txt
+  python -m leak_key ssh-search --limit 100
+  python -m leak_key ssh-validate --limit 50
+  python -m leak_key ssh-list
 """
 
 from __future__ import annotations
@@ -16,7 +19,9 @@ import logging
 import sys
 from pathlib import Path
 
-from . import config, pipeline, store
+from . import config, github, pipeline, store
+
+log = logging.getLogger(__name__)
 
 # Default search queries. Use specific prefixes to avoid doc-file noise.
 # "AIzaSy" is the Gemini prefix; "sk-proj-"/"sk-ant-" are OpenAI/Anthropic.
@@ -106,6 +111,44 @@ def cmd_export(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_ssh_search(args: argparse.Namespace) -> int:
+    client = github.GitHubClient()
+    log.info("Token loaded: %s", config.mask_token(client.token))
+    with store.Store(args.db) as db:
+        summary = pipeline.run_ssh_search(
+            client, db,
+            max_results_per_query=args.limit,
+            max_files_to_fetch=args.max_files,
+            dry_run=args.dry_run,
+        )
+        print(json.dumps(summary, indent=2, ensure_ascii=False))
+        print("\nSSH creds stats:", json.dumps(db.ssh_stats(), indent=2, ensure_ascii=False))
+    return 0
+
+
+def cmd_ssh_validate(args: argparse.Namespace) -> int:
+    with store.Store(args.db) as db:
+        summary = pipeline.run_ssh_validate(db, limit=args.limit, workers=args.workers, timeout=args.timeout)
+        print(json.dumps(summary, indent=2, ensure_ascii=False))
+        print("\nSSH creds stats:", json.dumps(db.ssh_stats(), indent=2, ensure_ascii=False))
+    return 0
+
+
+def cmd_ssh_list(args: argparse.Namespace) -> int:
+    with store.Store(args.db) as db:
+        rows = db.get_valid_ssh()
+        if args.out:
+            lines = []
+            for r in rows:
+                lines.append(f"{r['username']}@{r['host']}:{r['port']} [{r['cred_type']}]")
+            Path(args.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
+            print(f"Wrote {len(rows)} SSH creds to {args.out}")
+        else:
+            for r in rows:
+                print(f"{r['username']}@{r['host']}:{r['port']} [{r['cred_type']}] {r['detail']}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="leak_key", description="Discover and validate leaked LLM API keys.")
     p.add_argument("-v", "--verbose", action="store_true")
@@ -139,6 +182,25 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--out", help="Output file (default: stdout).")
     sp.add_argument("--db", default="data/keys.db")
     sp.set_defaults(func=cmd_export)
+
+    sp = sub.add_parser("ssh-search", help="Search GitHub for SSH credentials (sshpass/keys/env).")
+    sp.add_argument("--limit", type=int, default=100, help="Max results per query.")
+    sp.add_argument("--max-files", type=int, default=400, help="Max files to fetch full content.")
+    sp.add_argument("--db", default="data/keys.db")
+    sp.add_argument("--dry-run", action="store_true")
+    sp.set_defaults(func=cmd_ssh_search)
+
+    sp = sub.add_parser("ssh-validate", help="Validate SSH credentials by connecting.")
+    sp.add_argument("--limit", type=int, default=50)
+    sp.add_argument("--workers", type=int, default=4)
+    sp.add_argument("--timeout", type=int, default=8)
+    sp.add_argument("--db", default="data/keys.db")
+    sp.set_defaults(func=cmd_ssh_validate)
+
+    sp = sub.add_parser("ssh-list", help="List valid SSH credentials.")
+    sp.add_argument("--out", help="Output file (default: stdout).")
+    sp.add_argument("--db", default="data/keys.db")
+    sp.set_defaults(func=cmd_ssh_list)
 
     return p
 
