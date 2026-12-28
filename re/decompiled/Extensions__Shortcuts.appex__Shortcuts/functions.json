@@ -1,0 +1,5656 @@
+[
+  {
+    "address": "0x100004000",
+    "confidence": "runtime_table",
+    "end": "0x100004044",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 68
+  },
+  {
+    "address": "0x100004044",
+    "confidence": "runtime_table",
+    "end": "0x1000040f8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 180
+  },
+  {
+    "address": "0x1000040f8",
+    "confidence": "runtime_table",
+    "end": "0x100004150",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 88
+  },
+  {
+    "address": "0x100004150",
+    "confidence": "runtime_table",
+    "end": "0x1000042f4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 420
+  },
+  {
+    "address": "0x1000042f4",
+    "confidence": "runtime_table",
+    "end": "0x100004330",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 60
+  },
+  {
+    "address": "0x100004330",
+    "confidence": "runtime_table",
+    "end": "0x1000043ec",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 188
+  },
+  {
+    "address": "0x1000043ec",
+    "confidence": "runtime_table",
+    "end": "0x10000450c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 288
+  },
+  {
+    "address": "0x10000450c",
+    "confidence": "runtime_table",
+    "end": "0x100004594",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 136
+  },
+  {
+    "address": "0x100004594",
+    "confidence": "runtime_table",
+    "end": "0x100004758",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 452
+  },
+  {
+    "address": "0x100004758",
+    "confidence": "runtime_table",
+    "end": "0x1000047c8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 112
+  },
+  {
+    "address": "0x1000047c8",
+    "confidence": "runtime_table",
+    "end": "0x10000485c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 148
+  },
+  {
+    "address": "0x10000485c",
+    "confidence": "runtime_table",
+    "end": "0x100004908",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 172
+  },
+  {
+    "address": "0x100004908",
+    "confidence": "runtime_table",
+    "end": "0x100004e58",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 1360
+  },
+  {
+    "address": "0x100004e58",
+    "confidence": "runtime_table",
+    "end": "0x100004ef4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 156
+  },
+  {
+    "address": "0x100004ef4",
+    "confidence": "runtime_table",
+    "end": "0x100004fd8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 228
+  },
+  {
+    "address": "0x100004fd8",
+    "confidence": "runtime_table",
+    "end": "0x100005080",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 168
+  },
+  {
+    "address": "0x100005080",
+    "confidence": "runtime_table",
+    "end": "0x10000534c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 716
+  },
+  {
+    "address": "0x10000534c",
+    "confidence": "runtime_table",
+    "end": "0x100005430",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 228
+  },
+  {
+    "address": "0x100005430",
+    "confidence": "runtime_table",
+    "end": "0x100005528",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 248
+  },
+  {
+    "address": "0x100005528",
+    "confidence": "runtime_table",
+    "end": "0x100005620",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 248
+  },
+  {
+    "address": "0x100005620",
+    "confidence": "runtime_table",
+    "end": "0x100005690",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 112
+  },
+  {
+    "address": "0x100005690",
+    "confidence": "runtime_table",
+    "end": "0x100005724",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 148
+  },
+  {
+    "address": "0x100005724",
+    "confidence": "runtime_table",
+    "end": "0x1000057d0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 172
+  },
+  {
+    "address": "0x1000057d0",
+    "confidence": "runtime_table",
+    "end": "0x100005c34",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 1124
+  },
+  {
+    "address": "0x100005c34",
+    "confidence": "runtime_table",
+    "end": "0x100005cdc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 168
+  },
+  {
+    "address": "0x100005cdc",
+    "confidence": "runtime_table",
+    "end": "0x100005fac",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 720
+  },
+  {
+    "address": "0x100005fac",
+    "confidence": "runtime_table",
+    "end": "0x100006090",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 228
+  },
+  {
+    "address": "0x100006090",
+    "confidence": "runtime_table",
+    "end": "0x100006188",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 248
+  },
+  {
+    "address": "0x100006188",
+    "confidence": "runtime_table",
+    "end": "0x1000061cc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 68
+  },
+  {
+    "address": "0x1000061cc",
+    "confidence": "runtime_table",
+    "end": "0x100006234",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 104
+  },
+  {
+    "address": "0x100006234",
+    "confidence": "runtime_table",
+    "end": "0x100006294",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 96
+  },
+  {
+    "address": "0x100006294",
+    "confidence": "runtime_table",
+    "end": "0x1000064fc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 616
+  },
+  {
+    "address": "0x1000064fc",
+    "confidence": "runtime_table",
+    "end": "0x100006554",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 88
+  },
+  {
+    "address": "0x100006554",
+    "confidence": "runtime_table",
+    "end": "0x100006604",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 176
+  },
+  {
+    "address": "0x100006604",
+    "confidence": "runtime_table",
+    "end": "0x1000066b4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 176
+  },
+  {
+    "address": "0x1000066b4",
+    "confidence": "runtime_table",
+    "end": "0x100006780",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 204
+  },
+  {
+    "address": "0x100006780",
+    "confidence": "runtime_table",
+    "end": "0x1000067c4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 68
+  },
+  {
+    "address": "0x1000067c4",
+    "confidence": "runtime_table",
+    "end": "0x10000682c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 104
+  },
+  {
+    "address": "0x10000682c",
+    "confidence": "runtime_table",
+    "end": "0x10000688c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 96
+  },
+  {
+    "address": "0x10000688c",
+    "confidence": "runtime_table",
+    "end": "0x1000069fc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 368
+  },
+  {
+    "address": "0x1000069fc",
+    "confidence": "runtime_table",
+    "end": "0x100006aac",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 176
+  },
+  {
+    "address": "0x100006aac",
+    "confidence": "runtime_table",
+    "end": "0x100006afc",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 80
+  },
+  {
+    "address": "0x100006afc",
+    "confidence": "runtime_table",
+    "end": "0x100006b0c",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x100006b0c",
+    "confidence": "runtime_table",
+    "end": "0x100006b48",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 60
+  },
+  {
+    "address": "0x100006b48",
+    "confidence": "runtime_table",
+    "end": "0x100006b50",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x100006b50",
+    "confidence": "runtime_table",
+    "end": "0x100006b70",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 32
+  },
+  {
+    "address": "0x100006b70",
+    "confidence": "runtime_table",
+    "end": "0x100006b94",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100006b94",
+    "confidence": "runtime_table",
+    "end": "0x100006bdc",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x100006bdc",
+    "confidence": "runtime_table",
+    "end": "0x100006c1c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100006c1c",
+    "confidence": "runtime_table",
+    "end": "0x100006c20",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c20",
+    "confidence": "runtime_table",
+    "end": "0x100006c24",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c24",
+    "confidence": "runtime_table",
+    "end": "0x100006c28",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c28",
+    "confidence": "runtime_table",
+    "end": "0x100006c2c",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c2c",
+    "confidence": "runtime_table",
+    "end": "0x100006c30",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c30",
+    "confidence": "runtime_table",
+    "end": "0x100006c34",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c34",
+    "confidence": "runtime_table",
+    "end": "0x100006c38",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c38",
+    "confidence": "runtime_table",
+    "end": "0x100006c3c",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c3c",
+    "confidence": "runtime_table",
+    "end": "0x100006c40",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c40",
+    "confidence": "runtime_table",
+    "end": "0x100006c80",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100006c80",
+    "confidence": "runtime_table",
+    "end": "0x100006c84",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006c84",
+    "confidence": "runtime_table",
+    "end": "0x100006cc4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100006cc4",
+    "confidence": "runtime_table",
+    "end": "0x100006cd4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x100006cd4",
+    "confidence": "runtime_table",
+    "end": "0x100006ce8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x100006ce8",
+    "confidence": "runtime_table",
+    "end": "0x100006d28",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100006d28",
+    "confidence": "runtime_table",
+    "end": "0x100006d4c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100006d4c",
+    "confidence": "runtime_table",
+    "end": "0x100006d9c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 80
+  },
+  {
+    "address": "0x100006d9c",
+    "confidence": "runtime_table",
+    "end": "0x100006eec",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 336
+  },
+  {
+    "address": "0x100006eec",
+    "confidence": "runtime_table",
+    "end": "0x100006f34",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x100006f34",
+    "confidence": "runtime_table",
+    "end": "0x100006f68",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 52
+  },
+  {
+    "address": "0x100006f68",
+    "confidence": "runtime_table",
+    "end": "0x100006f8c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100006f8c",
+    "confidence": "runtime_table",
+    "end": "0x100006f90",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006f90",
+    "confidence": "runtime_table",
+    "end": "0x100006fa4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x100006fa4",
+    "confidence": "runtime_table",
+    "end": "0x100006fa8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006fa8",
+    "confidence": "runtime_table",
+    "end": "0x100006fc0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 24
+  },
+  {
+    "address": "0x100006fc0",
+    "confidence": "runtime_table",
+    "end": "0x100006fc4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006fc4",
+    "confidence": "runtime_table",
+    "end": "0x100006fc8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100006fc8",
+    "confidence": "runtime_table",
+    "end": "0x100007014",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 76
+  },
+  {
+    "address": "0x100007014",
+    "confidence": "runtime_table",
+    "end": "0x100007068",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 84
+  },
+  {
+    "address": "0x100007068",
+    "confidence": "runtime_table",
+    "end": "0x1000070a8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000070a8",
+    "confidence": "runtime_table",
+    "end": "0x1000070ac",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x1000070ac",
+    "confidence": "runtime_table",
+    "end": "0x1000070d4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 40
+  },
+  {
+    "address": "0x1000070d4",
+    "confidence": "runtime_table",
+    "end": "0x1000070d8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x1000070d8",
+    "confidence": "runtime_table",
+    "end": "0x100007118",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007118",
+    "confidence": "runtime_table",
+    "end": "0x10000711c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000711c",
+    "confidence": "runtime_table",
+    "end": "0x10000715c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000715c",
+    "confidence": "runtime_table",
+    "end": "0x10000716c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x10000716c",
+    "confidence": "runtime_table",
+    "end": "0x100007180",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x100007180",
+    "confidence": "runtime_table",
+    "end": "0x1000071c0",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000071c0",
+    "confidence": "runtime_table",
+    "end": "0x1000071e4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x1000071e4",
+    "confidence": "runtime_table",
+    "end": "0x100007208",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100007208",
+    "confidence": "runtime_table",
+    "end": "0x10000727c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 116
+  },
+  {
+    "address": "0x10000727c",
+    "confidence": "runtime_table",
+    "end": "0x1000072e0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 100
+  },
+  {
+    "address": "0x1000072e0",
+    "confidence": "runtime_table",
+    "end": "0x100007358",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 120
+  },
+  {
+    "address": "0x100007358",
+    "confidence": "runtime_table",
+    "end": "0x100007380",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 40
+  },
+  {
+    "address": "0x100007380",
+    "confidence": "runtime_table",
+    "end": "0x100007384",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007384",
+    "confidence": "runtime_table",
+    "end": "0x1000073c4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000073c4",
+    "confidence": "runtime_table",
+    "end": "0x1000073c8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x1000073c8",
+    "confidence": "runtime_table",
+    "end": "0x100007408",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007408",
+    "confidence": "runtime_table",
+    "end": "0x100007418",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x100007418",
+    "confidence": "runtime_table",
+    "end": "0x10000742c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x10000742c",
+    "confidence": "runtime_table",
+    "end": "0x10000746c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000746c",
+    "confidence": "runtime_table",
+    "end": "0x100007494",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 40
+  },
+  {
+    "address": "0x100007494",
+    "confidence": "runtime_table",
+    "end": "0x1000074b8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x1000074b8",
+    "confidence": "runtime_table",
+    "end": "0x10000751c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 100
+  },
+  {
+    "address": "0x10000751c",
+    "confidence": "runtime_table",
+    "end": "0x100007544",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 40
+  },
+  {
+    "address": "0x100007544",
+    "confidence": "runtime_table",
+    "end": "0x100007548",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007548",
+    "confidence": "runtime_table",
+    "end": "0x100007588",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007588",
+    "confidence": "runtime_table",
+    "end": "0x10000758c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000758c",
+    "confidence": "runtime_table",
+    "end": "0x1000075cc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000075cc",
+    "confidence": "runtime_table",
+    "end": "0x1000075dc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x1000075dc",
+    "confidence": "runtime_table",
+    "end": "0x1000075f0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x1000075f0",
+    "confidence": "runtime_table",
+    "end": "0x100007630",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007630",
+    "confidence": "runtime_table",
+    "end": "0x10000765c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 44
+  },
+  {
+    "address": "0x10000765c",
+    "confidence": "runtime_table",
+    "end": "0x100007680",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100007680",
+    "confidence": "runtime_table",
+    "end": "0x1000076e4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 100
+  },
+  {
+    "address": "0x1000076e4",
+    "confidence": "runtime_table",
+    "end": "0x10000775c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 120
+  },
+  {
+    "address": "0x10000775c",
+    "confidence": "runtime_table",
+    "end": "0x100007784",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 40
+  },
+  {
+    "address": "0x100007784",
+    "confidence": "runtime_table",
+    "end": "0x100007788",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007788",
+    "confidence": "runtime_table",
+    "end": "0x1000077c8",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000077c8",
+    "confidence": "runtime_table",
+    "end": "0x1000077ec",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x1000077ec",
+    "confidence": "runtime_table",
+    "end": "0x100007848",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 92
+  },
+  {
+    "address": "0x100007848",
+    "confidence": "runtime_table",
+    "end": "0x100007a60",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 536
+  },
+  {
+    "address": "0x100007a60",
+    "confidence": "runtime_table",
+    "end": "0x100007b24",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 196
+  },
+  {
+    "address": "0x100007b24",
+    "confidence": "runtime_table",
+    "end": "0x100007b28",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007b28",
+    "confidence": "runtime_table",
+    "end": "0x100007b68",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007b68",
+    "confidence": "runtime_table",
+    "end": "0x100007b6c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007b6c",
+    "confidence": "runtime_table",
+    "end": "0x100007bac",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007bac",
+    "confidence": "runtime_table",
+    "end": "0x100007bb0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007bb0",
+    "confidence": "runtime_table",
+    "end": "0x100007bf0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007bf0",
+    "confidence": "runtime_table",
+    "end": "0x100007c24",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 52
+  },
+  {
+    "address": "0x100007c24",
+    "confidence": "runtime_table",
+    "end": "0x100007c78",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 84
+  },
+  {
+    "address": "0x100007c78",
+    "confidence": "runtime_table",
+    "end": "0x100007c84",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x100007c84",
+    "confidence": "runtime_table",
+    "end": "0x100007cbc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x100007cbc",
+    "confidence": "runtime_table",
+    "end": "0x100007cc0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007cc0",
+    "confidence": "runtime_table",
+    "end": "0x100007d00",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007d00",
+    "confidence": "runtime_table",
+    "end": "0x100007d04",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007d04",
+    "confidence": "runtime_table",
+    "end": "0x100007d44",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007d44",
+    "confidence": "runtime_table",
+    "end": "0x100007d48",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007d48",
+    "confidence": "runtime_table",
+    "end": "0x100007d88",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007d88",
+    "confidence": "runtime_table",
+    "end": "0x100007d8c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007d8c",
+    "confidence": "runtime_table",
+    "end": "0x100007dcc",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007dcc",
+    "confidence": "runtime_table",
+    "end": "0x100007dd0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007dd0",
+    "confidence": "runtime_table",
+    "end": "0x100007e14",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 68
+  },
+  {
+    "address": "0x100007e14",
+    "confidence": "runtime_table",
+    "end": "0x100007e4c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x100007e4c",
+    "confidence": "runtime_table",
+    "end": "0x100007e70",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100007e70",
+    "confidence": "runtime_table",
+    "end": "0x100007ea4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 52
+  },
+  {
+    "address": "0x100007ea4",
+    "confidence": "runtime_table",
+    "end": "0x100007edc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x100007edc",
+    "confidence": "runtime_table",
+    "end": "0x100007ee0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007ee0",
+    "confidence": "runtime_table",
+    "end": "0x100007f20",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007f20",
+    "confidence": "runtime_table",
+    "end": "0x100007f28",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x100007f28",
+    "confidence": "runtime_table",
+    "end": "0x100007f60",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x100007f60",
+    "confidence": "runtime_table",
+    "end": "0x100007f64",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007f64",
+    "confidence": "runtime_table",
+    "end": "0x100007fa4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007fa4",
+    "confidence": "runtime_table",
+    "end": "0x100007fa8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100007fa8",
+    "confidence": "runtime_table",
+    "end": "0x100007fe8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100007fe8",
+    "confidence": "runtime_table",
+    "end": "0x10000800c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x10000800c",
+    "confidence": "runtime_table",
+    "end": "0x100008020",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x100008020",
+    "confidence": "runtime_table",
+    "end": "0x100008060",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008060",
+    "confidence": "runtime_table",
+    "end": "0x100008084",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100008084",
+    "confidence": "runtime_table",
+    "end": "0x100008140",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 188
+  },
+  {
+    "address": "0x100008140",
+    "confidence": "runtime_table",
+    "end": "0x1000081dc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 156
+  },
+  {
+    "address": "0x1000081dc",
+    "confidence": "runtime_table",
+    "end": "0x100008318",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 316
+  },
+  {
+    "address": "0x100008318",
+    "confidence": "runtime_table",
+    "end": "0x10000833c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x10000833c",
+    "confidence": "runtime_table",
+    "end": "0x100008388",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 76
+  },
+  {
+    "address": "0x100008388",
+    "confidence": "runtime_table",
+    "end": "0x1000083dc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 84
+  },
+  {
+    "address": "0x1000083dc",
+    "confidence": "runtime_table",
+    "end": "0x100008404",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 40
+  },
+  {
+    "address": "0x100008404",
+    "confidence": "runtime_table",
+    "end": "0x100008408",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008408",
+    "confidence": "runtime_table",
+    "end": "0x100008448",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008448",
+    "confidence": "runtime_table",
+    "end": "0x10000844c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000844c",
+    "confidence": "runtime_table",
+    "end": "0x10000848c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000848c",
+    "confidence": "runtime_table",
+    "end": "0x100008490",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008490",
+    "confidence": "runtime_table",
+    "end": "0x1000084d0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000084d0",
+    "confidence": "runtime_table",
+    "end": "0x1000084dc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x1000084dc",
+    "confidence": "runtime_table",
+    "end": "0x1000084e0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x1000084e0",
+    "confidence": "runtime_table",
+    "end": "0x100008520",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008520",
+    "confidence": "runtime_table",
+    "end": "0x100008524",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008524",
+    "confidence": "runtime_table",
+    "end": "0x100008564",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008564",
+    "confidence": "runtime_table",
+    "end": "0x100008568",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008568",
+    "confidence": "runtime_table",
+    "end": "0x1000085a8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000085a8",
+    "confidence": "runtime_table",
+    "end": "0x1000085ac",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x1000085ac",
+    "confidence": "runtime_table",
+    "end": "0x1000085ec",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x1000085ec",
+    "confidence": "runtime_table",
+    "end": "0x100008618",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 44
+  },
+  {
+    "address": "0x100008618",
+    "confidence": "runtime_table",
+    "end": "0x100008a38",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 1056
+  },
+  {
+    "address": "0x100008a38",
+    "confidence": "runtime_table",
+    "end": "0x100008a3c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008a3c",
+    "confidence": "runtime_table",
+    "end": "0x100008a60",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100008a60",
+    "confidence": "runtime_table",
+    "end": "0x100008a74",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x100008a74",
+    "confidence": "runtime_table",
+    "end": "0x100008ab4",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008ab4",
+    "confidence": "runtime_table",
+    "end": "0x100008aec",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x100008aec",
+    "confidence": "runtime_table",
+    "end": "0x100008af0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008af0",
+    "confidence": "runtime_table",
+    "end": "0x100008b30",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008b30",
+    "confidence": "runtime_table",
+    "end": "0x100008b34",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008b34",
+    "confidence": "runtime_table",
+    "end": "0x100008b74",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008b74",
+    "confidence": "runtime_table",
+    "end": "0x100008b78",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008b78",
+    "confidence": "runtime_table",
+    "end": "0x100008bb8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008bb8",
+    "confidence": "runtime_table",
+    "end": "0x100008bf8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008bf8",
+    "confidence": "runtime_table",
+    "end": "0x100008c30",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x100008c30",
+    "confidence": "runtime_table",
+    "end": "0x100008c34",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008c34",
+    "confidence": "runtime_table",
+    "end": "0x100008c74",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008c74",
+    "confidence": "runtime_table",
+    "end": "0x100008c78",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x100008c78",
+    "confidence": "runtime_table",
+    "end": "0x100008cb8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008cb8",
+    "confidence": "runtime_table",
+    "end": "0x100008cc8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x100008cc8",
+    "confidence": "runtime_table",
+    "end": "0x100008cdc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x100008cdc",
+    "confidence": "runtime_table",
+    "end": "0x100008d1c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008d1c",
+    "confidence": "runtime_table",
+    "end": "0x100008d5c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100008d5c",
+    "confidence": "runtime_table",
+    "end": "0x100008d88",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 44
+  },
+  {
+    "address": "0x100008d88",
+    "confidence": "runtime_table",
+    "end": "0x100008de4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 92
+  },
+  {
+    "address": "0x100008de4",
+    "confidence": "runtime_table",
+    "end": "0x100008e34",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 80
+  },
+  {
+    "address": "0x100008e34",
+    "confidence": "runtime_table",
+    "end": "0x100008f18",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 228
+  },
+  {
+    "address": "0x100008f18",
+    "confidence": "runtime_table",
+    "end": "0x100008f60",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x100008f60",
+    "confidence": "runtime_table",
+    "end": "0x100008f84",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x100008f84",
+    "confidence": "runtime_table",
+    "end": "0x100008fd4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 80
+  },
+  {
+    "address": "0x100008fd4",
+    "confidence": "runtime_table",
+    "end": "0x100009028",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 84
+  },
+  {
+    "address": "0x100009028",
+    "confidence": "runtime_table",
+    "end": "0x100009068",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x100009068",
+    "confidence": "runtime_table",
+    "end": "0x10000908c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 36
+  },
+  {
+    "address": "0x10000908c",
+    "confidence": "runtime_table",
+    "end": "0x1000090b4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 40
+  },
+  {
+    "address": "0x1000090b4",
+    "confidence": "runtime_table",
+    "end": "0x1000090b8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x1000090b8",
+    "confidence": "runtime_table",
+    "end": "0x1000090bc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x1000090bc",
+    "confidence": "runtime_table",
+    "end": "0x1000090cc",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.ProxyShortcutProvider",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x1000090cc",
+    "confidence": "runtime_table",
+    "end": "0x1000090dc",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.GlobalRoutingIntent",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x1000090dc",
+    "confidence": "runtime_table",
+    "end": "0x1000090ec",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.VPNStatusIntent",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x1000090ec",
+    "confidence": "runtime_table",
+    "end": "0x1000090fc",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.VPNStatusResult",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x1000090fc",
+    "confidence": "runtime_table",
+    "end": "0x10000910c",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.StopVPNIntent",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x10000910c",
+    "confidence": "runtime_table",
+    "end": "0x10000911c",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.StartVPNIntent",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x10000911c",
+    "confidence": "runtime_table",
+    "end": "0x10000912c",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.ToggleVPNIntent",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x10000912c",
+    "confidence": "runtime_table",
+    "end": "0x10000913c",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.ToggleTUNIntent",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x10000913c",
+    "confidence": "runtime_table",
+    "end": "0x100009170",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 52
+  },
+  {
+    "address": "0x100009170",
+    "confidence": "runtime_table",
+    "end": "0x1000091a4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 52
+  },
+  {
+    "address": "0x1000091a4",
+    "confidence": "runtime_table",
+    "end": "0x1000091d8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 52
+  },
+  {
+    "address": "0x1000091d8",
+    "confidence": "runtime_table",
+    "end": "0x10000921c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 68
+  },
+  {
+    "address": "0x10000921c",
+    "confidence": "runtime_table",
+    "end": "0x100009280",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 100
+  },
+  {
+    "address": "0x100009280",
+    "confidence": "runtime_table",
+    "end": "0x100009344",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 196
+  },
+  {
+    "address": "0x100009344",
+    "confidence": "runtime_table",
+    "end": "0x1000093f8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 180
+  },
+  {
+    "address": "0x1000093f8",
+    "confidence": "runtime_table",
+    "end": "0x100009580",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 392
+  },
+  {
+    "address": "0x100009580",
+    "confidence": "runtime_table",
+    "end": "0x100009680",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 256
+  },
+  {
+    "address": "0x100009680",
+    "confidence": "runtime_table",
+    "end": "0x1000097f4",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 372
+  },
+  {
+    "address": "0x1000097f4",
+    "confidence": "runtime_table",
+    "end": "0x100009a44",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 592
+  },
+  {
+    "address": "0x100009a44",
+    "confidence": "runtime_table",
+    "end": "0x10000a900",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 3772
+  },
+  {
+    "address": "0x10000a900",
+    "confidence": "runtime_table",
+    "end": "0x10000a938",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x10000a938",
+    "confidence": "runtime_table",
+    "end": "0x10000a950",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 24
+  },
+  {
+    "address": "0x10000a950",
+    "confidence": "runtime_table",
+    "end": "0x10000a990",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000a990",
+    "confidence": "runtime_table",
+    "end": "0x10000a9e0",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 80
+  },
+  {
+    "address": "0x10000a9e0",
+    "confidence": "runtime_table",
+    "end": "0x10000aa20",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000aa20",
+    "confidence": "runtime_table",
+    "end": "0x10000aa24",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa24",
+    "confidence": "runtime_table",
+    "end": "0x10000aa28",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa28",
+    "confidence": "runtime_table",
+    "end": "0x10000aa2c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa2c",
+    "confidence": "runtime_table",
+    "end": "0x10000aa30",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa30",
+    "confidence": "runtime_table",
+    "end": "0x10000aa34",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa34",
+    "confidence": "runtime_table",
+    "end": "0x10000aa38",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa38",
+    "confidence": "runtime_table",
+    "end": "0x10000aa3c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa3c",
+    "confidence": "runtime_table",
+    "end": "0x10000aa40",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa40",
+    "confidence": "runtime_table",
+    "end": "0x10000aa44",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa44",
+    "confidence": "runtime_table",
+    "end": "0x10000aa48",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa48",
+    "confidence": "runtime_table",
+    "end": "0x10000aa4c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa4c",
+    "confidence": "runtime_table",
+    "end": "0x10000aa50",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa50",
+    "confidence": "runtime_table",
+    "end": "0x10000aa54",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000aa54",
+    "confidence": "runtime_table",
+    "end": "0x10000aa8c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 56
+  },
+  {
+    "address": "0x10000aa8c",
+    "confidence": "runtime_table",
+    "end": "0x10000aaa0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x10000aaa0",
+    "confidence": "runtime_table",
+    "end": "0x10000aaf8",
+    "evidence": [
+      "symbol",
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "name": "_main",
+    "named_by": [
+      "symbol"
+    ],
+    "size": 88
+  },
+  {
+    "address": "0x10000aaf8",
+    "confidence": "runtime_table",
+    "end": "0x10000ab38",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000ab38",
+    "confidence": "runtime_table",
+    "end": "0x10000ab3c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000ab3c",
+    "confidence": "runtime_table",
+    "end": "0x10000ab7c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000ab7c",
+    "confidence": "runtime_table",
+    "end": "0x10000abbc",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000abbc",
+    "confidence": "runtime_table",
+    "end": "0x10000abcc",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.ShortcutsExtension",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x10000abcc",
+    "confidence": "runtime_table",
+    "end": "0x10000abd8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x10000abd8",
+    "confidence": "runtime_table",
+    "end": "0x10000abdc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000abdc",
+    "confidence": "runtime_table",
+    "end": "0x10000ac1c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000ac1c",
+    "confidence": "runtime_table",
+    "end": "0x10000ad3c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 288
+  },
+  {
+    "address": "0x10000ad3c",
+    "confidence": "runtime_table",
+    "end": "0x10000ade8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 172
+  },
+  {
+    "address": "0x10000ade8",
+    "confidence": "runtime_table",
+    "end": "0x10000ae70",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 136
+  },
+  {
+    "address": "0x10000ae70",
+    "confidence": "runtime_table",
+    "end": "0x10000af18",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 168
+  },
+  {
+    "address": "0x10000af18",
+    "confidence": "runtime_table",
+    "end": "0x10000af44",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 44
+  },
+  {
+    "address": "0x10000af44",
+    "confidence": "runtime_table",
+    "end": "0x10000afb0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 108
+  },
+  {
+    "address": "0x10000afb0",
+    "confidence": "runtime_table",
+    "end": "0x10000afb4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000afb4",
+    "confidence": "runtime_table",
+    "end": "0x10000b004",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 80
+  },
+  {
+    "address": "0x10000b004",
+    "confidence": "runtime_table",
+    "end": "0x10000b044",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000b044",
+    "confidence": "runtime_table",
+    "end": "0x10000b0b8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 116
+  },
+  {
+    "address": "0x10000b0b8",
+    "confidence": "runtime_table",
+    "end": "0x10000b2c4",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 524
+  },
+  {
+    "address": "0x10000b2c4",
+    "confidence": "runtime_table",
+    "end": "0x10000b344",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 128
+  },
+  {
+    "address": "0x10000b344",
+    "confidence": "runtime_table",
+    "end": "0x10000b354",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x10000b354",
+    "confidence": "runtime_table",
+    "end": "0x10000b374",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.SharedDefaults",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 32
+  },
+  {
+    "address": "0x10000b374",
+    "confidence": "runtime_table",
+    "end": "0x10000b37c",
+    "evidence": [
+      "macho_function_starts",
+      "objc_metadata"
+    ],
+    "extent": "next_start",
+    "name": "+[PXServer supportsSecureCoding]",
+    "named_by": [
+      "objc_metadata"
+    ],
+    "size": 8
+  },
+  {
+    "address": "0x10000b37c",
+    "confidence": "runtime_table",
+    "end": "0x10000b72c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 944
+  },
+  {
+    "address": "0x10000b72c",
+    "confidence": "runtime_table",
+    "end": "0x10000b780",
+    "evidence": [
+      "macho_function_starts",
+      "objc_metadata"
+    ],
+    "extent": "next_start",
+    "name": "-[PXServer encodeWithCoder:]",
+    "named_by": [
+      "objc_metadata"
+    ],
+    "size": 84
+  },
+  {
+    "address": "0x10000b780",
+    "confidence": "runtime_table",
+    "end": "0x10000beec",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 1900
+  },
+  {
+    "address": "0x10000beec",
+    "confidence": "runtime_table",
+    "end": "0x10000bf10",
+    "evidence": [
+      "macho_function_starts",
+      "objc_metadata"
+    ],
+    "extent": "next_start",
+    "name": "-[PXServer initWithCoder:]",
+    "named_by": [
+      "objc_metadata"
+    ],
+    "size": 36
+  },
+  {
+    "address": "0x10000bf10",
+    "confidence": "runtime_table",
+    "end": "0x10000bf3c",
+    "evidence": [
+      "macho_function_starts",
+      "objc_metadata"
+    ],
+    "extent": "next_start",
+    "name": "-[PXServer init]",
+    "named_by": [
+      "objc_metadata"
+    ],
+    "size": 44
+  },
+  {
+    "address": "0x10000bf3c",
+    "confidence": "runtime_table",
+    "end": "0x10000bf6c",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 48
+  },
+  {
+    "address": "0x10000bf6c",
+    "confidence": "runtime_table",
+    "end": "0x10000c010",
+    "evidence": [
+      "macho_function_starts",
+      "objc_metadata"
+    ],
+    "extent": "next_start",
+    "name": "-[PXServer .cxx_destruct]",
+    "named_by": [
+      "objc_metadata"
+    ],
+    "size": 164
+  },
+  {
+    "address": "0x10000c010",
+    "confidence": "runtime_table",
+    "end": "0x10000c030",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.Server",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 32
+  },
+  {
+    "address": "0x10000c030",
+    "confidence": "runtime_table",
+    "end": "0x10000c03c",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x10000c03c",
+    "confidence": "runtime_table",
+    "end": "0x10000c040",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000c040",
+    "confidence": "runtime_table",
+    "end": "0x10000c0d0",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 144
+  },
+  {
+    "address": "0x10000c0d0",
+    "confidence": "runtime_table",
+    "end": "0x10000c180",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 176
+  },
+  {
+    "address": "0x10000c180",
+    "confidence": "runtime_table",
+    "end": "0x10000c188",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x10000c188",
+    "confidence": "runtime_table",
+    "end": "0x10000c190",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x10000c190",
+    "confidence": "runtime_table",
+    "end": "0x10000c1a0",
+    "evidence": [
+      "macho_function_starts",
+      "swift_metadata"
+    ],
+    "extent": "next_start",
+    "name": "type metadata accessor for Shortcuts.GlobalRouting",
+    "named_by": [
+      "swift_metadata"
+    ],
+    "size": 16
+  },
+  {
+    "address": "0x10000c1a0",
+    "confidence": "runtime_table",
+    "end": "0x10000c1ac",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x10000c1ac",
+    "confidence": "runtime_table",
+    "end": "0x10000c1c8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 28
+  },
+  {
+    "address": "0x10000c1c8",
+    "confidence": "runtime_table",
+    "end": "0x10000c210",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x10000c210",
+    "confidence": "runtime_table",
+    "end": "0x10000c4a4",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 660
+  },
+  {
+    "address": "0x10000c4a4",
+    "confidence": "runtime_table",
+    "end": "0x10000c4f0",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 76
+  },
+  {
+    "address": "0x10000c4f0",
+    "confidence": "runtime_table",
+    "end": "0x10000c608",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 280
+  },
+  {
+    "address": "0x10000c608",
+    "confidence": "runtime_table",
+    "end": "0x10000c678",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 112
+  },
+  {
+    "address": "0x10000c678",
+    "confidence": "runtime_table",
+    "end": "0x10000c788",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 272
+  },
+  {
+    "address": "0x10000c788",
+    "confidence": "runtime_table",
+    "end": "0x10000c804",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 124
+  },
+  {
+    "address": "0x10000c804",
+    "confidence": "runtime_table",
+    "end": "0x10000c810",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x10000c810",
+    "confidence": "runtime_table",
+    "end": "0x10000c81c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x10000c81c",
+    "confidence": "runtime_table",
+    "end": "0x10000c864",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x10000c864",
+    "confidence": "runtime_table",
+    "end": "0x10000c8cc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 104
+  },
+  {
+    "address": "0x10000c8cc",
+    "confidence": "runtime_table",
+    "end": "0x10000c92c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 96
+  },
+  {
+    "address": "0x10000c92c",
+    "confidence": "runtime_table",
+    "end": "0x10000cab8",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 396
+  },
+  {
+    "address": "0x10000cab8",
+    "confidence": "runtime_table",
+    "end": "0x10000cb14",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 92
+  },
+  {
+    "address": "0x10000cb14",
+    "confidence": "runtime_table",
+    "end": "0x10000cb54",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000cb54",
+    "confidence": "runtime_table",
+    "end": "0x10000cc24",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 208
+  },
+  {
+    "address": "0x10000cc24",
+    "confidence": "runtime_table",
+    "end": "0x10000ccdc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 184
+  },
+  {
+    "address": "0x10000ccdc",
+    "confidence": "runtime_table",
+    "end": "0x10000cdcc",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 240
+  },
+  {
+    "address": "0x10000cdcc",
+    "confidence": "runtime_table",
+    "end": "0x10000ce14",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x10000ce14",
+    "confidence": "runtime_table",
+    "end": "0x10000cfbc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 424
+  },
+  {
+    "address": "0x10000cfbc",
+    "confidence": "runtime_table",
+    "end": "0x10000d004",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x10000d004",
+    "confidence": "runtime_table",
+    "end": "0x10000d038",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 52
+  },
+  {
+    "address": "0x10000d038",
+    "confidence": "runtime_table",
+    "end": "0x10000d09c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 100
+  },
+  {
+    "address": "0x10000d09c",
+    "confidence": "runtime_table",
+    "end": "0x10000d0e4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x10000d0e4",
+    "confidence": "runtime_table",
+    "end": "0x10000d2d4",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 496
+  },
+  {
+    "address": "0x10000d2d4",
+    "confidence": "runtime_table",
+    "end": "0x10000d31c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x10000d31c",
+    "confidence": "runtime_table",
+    "end": "0x10000d35c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 64
+  },
+  {
+    "address": "0x10000d35c",
+    "confidence": "runtime_table",
+    "end": "0x10000d368",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 12
+  },
+  {
+    "address": "0x10000d368",
+    "confidence": "runtime_table",
+    "end": "0x10000d3cc",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 100
+  },
+  {
+    "address": "0x10000d3cc",
+    "confidence": "runtime_table",
+    "end": "0x10000d414",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 72
+  },
+  {
+    "address": "0x10000d414",
+    "confidence": "runtime_table",
+    "end": "0x10000d424",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 16
+  },
+  {
+    "address": "0x10000d424",
+    "confidence": "runtime_table",
+    "end": "0x10000d42c",
+    "evidence": [
+      "macho_function_starts",
+      "macho_fixup_pointer"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x10000d42c",
+    "confidence": "runtime_table",
+    "end": "0x10000d440",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x10000d440",
+    "confidence": "runtime_table",
+    "end": "0x10000d444",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 4
+  },
+  {
+    "address": "0x10000d444",
+    "confidence": "runtime_table",
+    "end": "0x10000d44c",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x10000d44c",
+    "confidence": "runtime_table",
+    "end": "0x10000d5d4",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 392
+  },
+  {
+    "address": "0x10000d5d4",
+    "confidence": "runtime_table",
+    "end": "0x10000d5dc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x10000d5dc",
+    "confidence": "runtime_table",
+    "end": "0x10000d8fc",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 800
+  },
+  {
+    "address": "0x10000d8fc",
+    "confidence": "runtime_table",
+    "end": "0x10000d904",
+    "evidence": [
+      "macho_function_starts"
+    ],
+    "extent": "next_start",
+    "size": 8
+  },
+  {
+    "address": "0x10000d904",
+    "confidence": "runtime_table",
+    "end": "0x10000d918",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x10000d918",
+    "confidence": "runtime_table",
+    "end": "0x10000d92c",
+    "evidence": [
+      "macho_function_starts",
+      "direct_call"
+    ],
+    "extent": "next_start",
+    "size": 20
+  },
+  {
+    "address": "0x10000d944",
+    "confidence": "inferred",
+    "end": "0x10000d950",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A14ShortcutPhraseV19StringInterpolationV06appendF0yyAA0acD5TokenOF",
+    "size": 12
+  },
+  {
+    "address": "0x10000d950",
+    "confidence": "inferred",
+    "end": "0x10000d95c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A14ShortcutPhraseV19StringInterpolationV13appendLiteralyySSF",
+    "size": 12
+  },
+  {
+    "address": "0x10000d95c",
+    "confidence": "inferred",
+    "end": "0x10000d968",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A14ShortcutPhraseV19StringInterpolationV15literalCapacity18interpolationCountAEyx_GSi_SitcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000d968",
+    "confidence": "inferred",
+    "end": "0x10000d974",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A14ShortcutPhraseV19stringInterpolationACyxGAC06StringF0Vyx_G_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000d974",
+    "confidence": "inferred",
+    "end": "0x10000d980",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A16ShortcutsBuilderO10buildBlockySayAA0A8ShortcutVGAFd_tFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000d980",
+    "confidence": "inferred",
+    "end": "0x10000d998",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A16ShortcutsBuilderO15buildExpressionyAA0A8ShortcutVAFFZ",
+    "size": 24
+  },
+  {
+    "address": "0x10000d998",
+    "confidence": "inferred",
+    "end": "0x10000d9d4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A19ShortcutPhraseTokenOMa",
+    "size": 60
+  },
+  {
+    "address": "0x10000d9d4",
+    "confidence": "inferred",
+    "end": "0x10000d9e0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A6IntentPAAE14isDiscoverableSbvgZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000d9e0",
+    "confidence": "inferred",
+    "end": "0x10000da10",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A6IntentPAAE14supportedModesAA0cE0VvgZ",
+    "size": 48
+  },
+  {
+    "address": "0x10000da10",
+    "confidence": "inferred",
+    "end": "0x10000da1c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A8ShortcutV6intent7phrases10shortTitle15systemImageNameACx_SayAA0aC6PhraseVyxGG10Foundation23LocalizedStringResourceVSgSSSgYttcAA0A6IntentRzlufC",
+    "size": 12
+  },
+  {
+    "address": "0x10000da1c",
+    "confidence": "inferred",
+    "end": "0x10000da34",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents0A8ShortcutVMa",
+    "size": 24
+  },
+  {
+    "address": "0x10000da34",
+    "confidence": "inferred",
+    "end": "0x10000da40",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents12IntentDialogV13stringLiteralACSS_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000da40",
+    "confidence": "inferred",
+    "end": "0x10000da4c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents12IntentDialogVMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000da4c",
+    "confidence": "inferred",
+    "end": "0x10000da58",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents12IntentResultPAAE6result5value6dialogAA0cD9ContainerVyqd__s5NeverOAjA0C6DialogVGqd___ALtAMRszAA01_C5ValueRd__lFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000da58",
+    "confidence": "inferred",
+    "end": "0x10000da64",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents12IntentResultPAAE6resultAA0cD9ContainerVys5NeverOA3HGyAIRszrlFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000da64",
+    "confidence": "inferred",
+    "end": "0x10000da70",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents14EntityPropertyC12wrappedValuexvg",
+    "size": 12
+  },
+  {
+    "address": "0x10000da70",
+    "confidence": "inferred",
+    "end": "0x10000da7c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents14EntityPropertyC12wrappedValuexvs",
+    "size": 12
+  },
+  {
+    "address": "0x10000da7c",
+    "confidence": "inferred",
+    "end": "0x10000da88",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents14EntityPropertyCAASb9ValueTypeRtzrlE5titleACyxG10Foundation23LocalizedStringResourceV_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000da88",
+    "confidence": "inferred",
+    "end": "0x10000da94",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents15IntentParameterC12wrappedValuexvg",
+    "size": 12
+  },
+  {
+    "address": "0x10000da94",
+    "confidence": "inferred",
+    "end": "0x10000daa0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents15IntentParameterCA2A0A4Enum9ValueTypeRpzrlE5title11description7default07requestF6Dialog0k14DisambiguationL023inputConnectionBehavior15supportedValuesACyxG10Foundation23LocalizedStringResourceV_AQSg09UnwrappedG0QzSgYtAA0cL0VSgAxA05InputoP0OYtSayAFGtcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000daa0",
+    "confidence": "inferred",
+    "end": "0x10000daac",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents21DisplayRepresentationV5ImageV10systemName10isTemplateAESS_SbSgtcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000daac",
+    "confidence": "inferred",
+    "end": "0x10000dab8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents21DisplayRepresentationV5ImageVMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000dab8",
+    "confidence": "inferred",
+    "end": "0x10000dac4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents21DisplayRepresentationV5title8subtitle5imageAC10Foundation23LocalizedStringResourceV_AISgAC5ImageVSgtcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000dac4",
+    "confidence": "inferred",
+    "end": "0x10000dad0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents21DisplayRepresentationVMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000dad0",
+    "confidence": "inferred",
+    "end": "0x10000daf4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents23InputConnectionBehaviorOMa",
+    "size": 36
+  },
+  {
+    "address": "0x10000daf4",
+    "confidence": "inferred",
+    "end": "0x10000db00",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents25TypeDisplayRepresentationV13stringLiteralACSS_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000db00",
+    "confidence": "inferred",
+    "end": "0x10000db18",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AppIntents.framework/AppIntents",
+    "name": "_$s10AppIntents25TypeDisplayRepresentationVMa",
+    "size": 24
+  },
+  {
+    "address": "0x10000db18",
+    "confidence": "inferred",
+    "end": "0x10000db24",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation22_convertNSErrorToErrorys0E0_pSo0C0CSgF",
+    "size": 12
+  },
+  {
+    "address": "0x10000db24",
+    "confidence": "inferred",
+    "end": "0x10000db30",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation23LocalizedStringResourceV13stringLiteralACSS_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000db30",
+    "confidence": "inferred",
+    "end": "0x10000db3c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation23LocalizedStringResourceV19stringInterpolationACSSAAE17LocalizationValueV0cF0V_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000db3c",
+    "confidence": "inferred",
+    "end": "0x10000db48",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation23LocalizedStringResourceVMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000db48",
+    "confidence": "inferred",
+    "end": "0x10000db54",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation4DataV19_bridgeToObjectiveCSo6NSDataCyF",
+    "size": 12
+  },
+  {
+    "address": "0x10000db54",
+    "confidence": "inferred",
+    "end": "0x10000db60",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation4DataV36_unconditionallyBridgeFromObjectiveCyACSo6NSDataCSgFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000db60",
+    "confidence": "inferred",
+    "end": "0x10000db6c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation4UUIDV10uuidStringSSvg",
+    "size": 12
+  },
+  {
+    "address": "0x10000db6c",
+    "confidence": "inferred",
+    "end": "0x10000db78",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation4UUIDVACycfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000db78",
+    "confidence": "inferred",
+    "end": "0x10000db84",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$s10Foundation4UUIDVMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000db84",
+    "confidence": "inferred",
+    "end": "0x10000db90",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/ExtensionFoundation.framework/ExtensionFoundation",
+    "name": "_$s19ExtensionFoundation03AppA0PAAE14extensionPointAA0caE0Vvg",
+    "size": 12
+  },
+  {
+    "address": "0x10000db90",
+    "confidence": "inferred",
+    "end": "0x10000db9c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftExtensionFoundation.dylib",
+    "name": "_$s19ExtensionFoundation03AppA0PAAE4mainyyKFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000db9c",
+    "confidence": "inferred",
+    "end": "0x10000dba8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/WidgetKit.framework/WidgetKit",
+    "name": "_$s9WidgetKit0A6CenterC18reloadAllTimelinesyyFTj",
+    "size": 12
+  },
+  {
+    "address": "0x10000dba8",
+    "confidence": "inferred",
+    "end": "0x10000dbb4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/WidgetKit.framework/WidgetKit",
+    "name": "_$s9WidgetKit0A6CenterC6sharedACvgZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000dbb4",
+    "confidence": "inferred",
+    "end": "0x10000dbc0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/WidgetKit.framework/WidgetKit",
+    "name": "_$s9WidgetKit0A6CenterCMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000dbc0",
+    "confidence": "inferred",
+    "end": "0x10000dbcc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/WidgetKit.framework/WidgetKit",
+    "name": "_$s9WidgetKit13ControlCenterC17reloadAllControlsyyFTj",
+    "size": 12
+  },
+  {
+    "address": "0x10000dbcc",
+    "confidence": "inferred",
+    "end": "0x10000dbd8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/WidgetKit.framework/WidgetKit",
+    "name": "_$s9WidgetKit13ControlCenterC6sharedACvgZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000dbd8",
+    "confidence": "inferred",
+    "end": "0x10000dbe4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/WidgetKit.framework/WidgetKit",
+    "name": "_$s9WidgetKit13ControlCenterCMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000dbe4",
+    "confidence": "inferred",
+    "end": "0x10000dbf0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSD10FoundationE19_bridgeToObjectiveCSo12NSDictionaryCyF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dbf0",
+    "confidence": "inferred",
+    "end": "0x10000dbfc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSS10FoundationE17LocalizationValueV19StringInterpolationV06appendE0yySSF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dbfc",
+    "confidence": "inferred",
+    "end": "0x10000dc08",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSS10FoundationE17LocalizationValueV19StringInterpolationV13appendLiteralyySSF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc08",
+    "confidence": "inferred",
+    "end": "0x10000dc14",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSS10FoundationE17LocalizationValueV19StringInterpolationV15literalCapacity18interpolationCountAESi_SitcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc14",
+    "confidence": "inferred",
+    "end": "0x10000dc20",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSS10FoundationE17LocalizationValueV19StringInterpolationVMa",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc20",
+    "confidence": "inferred",
+    "end": "0x10000dc2c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc2c",
+    "confidence": "inferred",
+    "end": "0x10000dc38",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc38",
+    "confidence": "inferred",
+    "end": "0x10000dc44",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$sSS4hash4intoys6HasherVz_tF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc44",
+    "confidence": "inferred",
+    "end": "0x10000dc50",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$sSS6appendyySSF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc50",
+    "confidence": "inferred",
+    "end": "0x10000dc5c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$sSS9hasPrefixySbSSF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc5c",
+    "confidence": "inferred",
+    "end": "0x10000dc68",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSa10FoundationE36_unconditionallyBridgeFromObjectiveCySayxGSo7NSArrayCSgFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc68",
+    "confidence": "inferred",
+    "end": "0x10000dc74",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_$sScA15unownedExecutorScevgTj",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc74",
+    "confidence": "inferred",
+    "end": "0x10000dc80",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_$sScC12continuation8functionScCyxq_GSccyxq_G_SStcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc80",
+    "confidence": "inferred",
+    "end": "0x10000dc8c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_$sScC6resume8throwingyq_n_tF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc8c",
+    "confidence": "inferred",
+    "end": "0x10000dc98",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_$sScC6resume9returningyxn_tF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dc98",
+    "confidence": "inferred",
+    "end": "0x10000dca4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSi10FoundationE19_bridgeToObjectiveCSo8NSNumberCyF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dca4",
+    "confidence": "inferred",
+    "end": "0x10000dcb0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSo12NSDictionaryC10FoundationE17dictionaryLiteralAByp_yptd_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000dcb0",
+    "confidence": "inferred",
+    "end": "0x10000dcbc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$sSo8NSStringC10FoundationE13stringLiteralABs12StaticStringV_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000dcbc",
+    "confidence": "inferred",
+    "end": "0x10000dcc8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss018_bridgeAnyObjectToB0yypyXlSgF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dcc8",
+    "confidence": "inferred",
+    "end": "0x10000dcd4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss11_StringGutsV4growyySiF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dcd4",
+    "confidence": "inferred",
+    "end": "0x10000dce0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss17_assertionFailure__5flagss5NeverOs12StaticStringV_SSs6UInt32VtF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dce0",
+    "confidence": "inferred",
+    "end": "0x10000dcec",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss18_CocoaArrayWrapperV8endIndexSivg",
+    "size": 12
+  },
+  {
+    "address": "0x10000dcec",
+    "confidence": "inferred",
+    "end": "0x10000dcf8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss18_CocoaArrayWrapperVyyXlSicig",
+    "size": 12
+  },
+  {
+    "address": "0x10000dcf8",
+    "confidence": "inferred",
+    "end": "0x10000dd04",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss18_DictionaryStorageC8allocate8capacityAByxq_GSi_tFZ",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd04",
+    "confidence": "inferred",
+    "end": "0x10000dd10",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss21_findStringSwitchCase5cases6stringSiSays06StaticB0VG_SStF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd10",
+    "confidence": "inferred",
+    "end": "0x10000dd28",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF",
+    "size": 24
+  },
+  {
+    "address": "0x10000dd28",
+    "confidence": "inferred",
+    "end": "0x10000dd34",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_$ss5ErrorP10FoundationE20localizedDescriptionSSvg",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd34",
+    "confidence": "inferred",
+    "end": "0x10000dd40",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss5print_9separator10terminatoryypd_S2StF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd40",
+    "confidence": "inferred",
+    "end": "0x10000dd4c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss6HasherV5_seedABSi_tcfC",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd4c",
+    "confidence": "inferred",
+    "end": "0x10000dd58",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss6HasherV9_finalizeSiyF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd58",
+    "confidence": "inferred",
+    "end": "0x10000dd64",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_$ss9_typeName_9qualifiedSSypXp_SbtF",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd64",
+    "confidence": "runtime_table",
+    "end": "0x10000dd70",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+    "name": "_AudioServicesPlaySystemSound",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd70",
+    "confidence": "runtime_table",
+    "end": "0x10000dd7c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+    "name": "_CFAbsoluteTimeGetCurrent",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd7c",
+    "confidence": "image_entry",
+    "end": "0x10000dd88",
+    "evidence": [
+      "image_entry",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "name": "_NSExtensionMain",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd88",
+    "confidence": "runtime_table",
+    "end": "0x10000dd94",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "__Block_copy",
+    "size": 12
+  },
+  {
+    "address": "0x10000dd94",
+    "confidence": "runtime_table",
+    "end": "0x10000dda0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "__Block_release",
+    "size": 12
+  },
+  {
+    "address": "0x10000dda0",
+    "confidence": "runtime_table",
+    "end": "0x10000ddac",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "___stack_chk_fail",
+    "size": 12
+  },
+  {
+    "address": "0x10000ddac",
+    "confidence": "runtime_table",
+    "end": "0x10000ddb8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "__availability_version_check",
+    "size": 12
+  },
+  {
+    "address": "0x10000ddb8",
+    "confidence": "runtime_table",
+    "end": "0x10000ddc4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "__swift_stdlib_reportUnimplementedInitializer",
+    "size": 12
+  },
+  {
+    "address": "0x10000ddc4",
+    "confidence": "runtime_table",
+    "end": "0x10000ddd0",
+    "evidence": [
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_dispatch_once_f",
+    "size": 12
+  },
+  {
+    "address": "0x10000ddd0",
+    "confidence": "runtime_table",
+    "end": "0x10000dddc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_dlsym",
+    "size": 12
+  },
+  {
+    "address": "0x10000dddc",
+    "confidence": "runtime_table",
+    "end": "0x10000dde8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_fclose",
+    "size": 12
+  },
+  {
+    "address": "0x10000dde8",
+    "confidence": "runtime_table",
+    "end": "0x10000ddf4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_fopen",
+    "size": 12
+  },
+  {
+    "address": "0x10000ddf4",
+    "confidence": "runtime_table",
+    "end": "0x10000de00",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_fread",
+    "size": 12
+  },
+  {
+    "address": "0x10000de00",
+    "confidence": "runtime_table",
+    "end": "0x10000de0c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_free",
+    "size": 12
+  },
+  {
+    "address": "0x10000de0c",
+    "confidence": "runtime_table",
+    "end": "0x10000de18",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_fseek",
+    "size": 12
+  },
+  {
+    "address": "0x10000de18",
+    "confidence": "runtime_table",
+    "end": "0x10000de24",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_ftell",
+    "size": 12
+  },
+  {
+    "address": "0x10000de24",
+    "confidence": "runtime_table",
+    "end": "0x10000de30",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_malloc",
+    "size": 12
+  },
+  {
+    "address": "0x10000de30",
+    "confidence": "runtime_table",
+    "end": "0x10000de3c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_allocWithZone",
+    "size": 12
+  },
+  {
+    "address": "0x10000de3c",
+    "confidence": "runtime_table",
+    "end": "0x10000de48",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_msgSend",
+    "size": 12
+  },
+  {
+    "address": "0x10000de48",
+    "confidence": "runtime_table",
+    "end": "0x10000de54",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_msgSendSuper2",
+    "size": 12
+  },
+  {
+    "address": "0x10000de54",
+    "confidence": "runtime_table",
+    "end": "0x10000de60",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_opt_self",
+    "size": 12
+  },
+  {
+    "address": "0x10000de60",
+    "confidence": "runtime_table",
+    "end": "0x10000de6c",
+    "evidence": [
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release",
+    "size": 12
+  },
+  {
+    "address": "0x10000de6c",
+    "confidence": "runtime_table",
+    "end": "0x10000de78",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x19",
+    "size": 12
+  },
+  {
+    "address": "0x10000de78",
+    "confidence": "runtime_table",
+    "end": "0x10000de84",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x20",
+    "size": 12
+  },
+  {
+    "address": "0x10000de84",
+    "confidence": "runtime_table",
+    "end": "0x10000de90",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x21",
+    "size": 12
+  },
+  {
+    "address": "0x10000de90",
+    "confidence": "runtime_table",
+    "end": "0x10000de9c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x22",
+    "size": 12
+  },
+  {
+    "address": "0x10000de9c",
+    "confidence": "runtime_table",
+    "end": "0x10000dea8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x23",
+    "size": 12
+  },
+  {
+    "address": "0x10000dea8",
+    "confidence": "runtime_table",
+    "end": "0x10000deb4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x24",
+    "size": 12
+  },
+  {
+    "address": "0x10000deb4",
+    "confidence": "runtime_table",
+    "end": "0x10000dec0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x26",
+    "size": 12
+  },
+  {
+    "address": "0x10000dec0",
+    "confidence": "runtime_table",
+    "end": "0x10000decc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_release_x8",
+    "size": 12
+  },
+  {
+    "address": "0x10000decc",
+    "confidence": "runtime_table",
+    "end": "0x10000ded8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retain",
+    "size": 12
+  },
+  {
+    "address": "0x10000ded8",
+    "confidence": "runtime_table",
+    "end": "0x10000dee4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retainAutoreleasedReturnValue",
+    "size": 12
+  },
+  {
+    "address": "0x10000dee4",
+    "confidence": "runtime_table",
+    "end": "0x10000def0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retain_x19",
+    "size": 12
+  },
+  {
+    "address": "0x10000def0",
+    "confidence": "runtime_table",
+    "end": "0x10000defc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retain_x2",
+    "size": 12
+  },
+  {
+    "address": "0x10000defc",
+    "confidence": "runtime_table",
+    "end": "0x10000df08",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retain_x20",
+    "size": 12
+  },
+  {
+    "address": "0x10000df08",
+    "confidence": "runtime_table",
+    "end": "0x10000df14",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retain_x22",
+    "size": 12
+  },
+  {
+    "address": "0x10000df14",
+    "confidence": "runtime_table",
+    "end": "0x10000df20",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retain_x23",
+    "size": 12
+  },
+  {
+    "address": "0x10000df20",
+    "confidence": "runtime_table",
+    "end": "0x10000df2c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libobjc.A.dylib",
+    "name": "_objc_retain_x8",
+    "size": 12
+  },
+  {
+    "address": "0x10000df2c",
+    "confidence": "runtime_table",
+    "end": "0x10000df38",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_rewind",
+    "size": 12
+  },
+  {
+    "address": "0x10000df38",
+    "confidence": "runtime_table",
+    "end": "0x10000df44",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/libSystem.B.dylib",
+    "name": "_sscanf",
+    "size": 12
+  },
+  {
+    "address": "0x10000df44",
+    "confidence": "runtime_table",
+    "end": "0x10000df50",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_allocError",
+    "size": 12
+  },
+  {
+    "address": "0x10000df50",
+    "confidence": "runtime_table",
+    "end": "0x10000df5c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_allocObject",
+    "size": 12
+  },
+  {
+    "address": "0x10000df5c",
+    "confidence": "runtime_table",
+    "end": "0x10000df68",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_arrayDestroy",
+    "size": 12
+  },
+  {
+    "address": "0x10000df68",
+    "confidence": "runtime_table",
+    "end": "0x10000df74",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_bridgeObjectRelease",
+    "size": 12
+  },
+  {
+    "address": "0x10000df74",
+    "confidence": "runtime_table",
+    "end": "0x10000df80",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_bridgeObjectRetain",
+    "size": 12
+  },
+  {
+    "address": "0x10000df80",
+    "confidence": "runtime_table",
+    "end": "0x10000df8c",
+    "evidence": [
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_swift_continuation_await",
+    "size": 12
+  },
+  {
+    "address": "0x10000df8c",
+    "confidence": "runtime_table",
+    "end": "0x10000df98",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_swift_continuation_init",
+    "size": 12
+  },
+  {
+    "address": "0x10000df98",
+    "confidence": "runtime_table",
+    "end": "0x10000dfa4",
+    "evidence": [
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_swift_continuation_throwingResume",
+    "size": 12
+  },
+  {
+    "address": "0x10000dfa4",
+    "confidence": "runtime_table",
+    "end": "0x10000dfb0",
+    "evidence": [
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_swift_continuation_throwingResumeWithError",
+    "size": 12
+  },
+  {
+    "address": "0x10000dfb0",
+    "confidence": "runtime_table",
+    "end": "0x10000dfbc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_deallocClassInstance",
+    "size": 12
+  },
+  {
+    "address": "0x10000dfbc",
+    "confidence": "runtime_table",
+    "end": "0x10000dfc8",
+    "evidence": [
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_deallocObject",
+    "size": 12
+  },
+  {
+    "address": "0x10000dfc8",
+    "confidence": "runtime_table",
+    "end": "0x10000dfd4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_dynamicCast",
+    "size": 12
+  },
+  {
+    "address": "0x10000dfd4",
+    "confidence": "runtime_table",
+    "end": "0x10000dfe0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_dynamicCastObjCClass",
+    "size": 12
+  },
+  {
+    "address": "0x10000dfe0",
+    "confidence": "runtime_table",
+    "end": "0x10000dfec",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_errorInMain",
+    "size": 12
+  },
+  {
+    "address": "0x10000dfec",
+    "confidence": "runtime_table",
+    "end": "0x10000dff8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_errorRelease",
+    "size": 12
+  },
+  {
+    "address": "0x10000dff8",
+    "confidence": "runtime_table",
+    "end": "0x10000e004",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getErrorValue",
+    "size": 12
+  },
+  {
+    "address": "0x10000e004",
+    "confidence": "runtime_table",
+    "end": "0x10000e010",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getObjCClassFromMetadata",
+    "size": 12
+  },
+  {
+    "address": "0x10000e010",
+    "confidence": "runtime_table",
+    "end": "0x10000e01c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getObjCClassMetadata",
+    "size": 12
+  },
+  {
+    "address": "0x10000e01c",
+    "confidence": "runtime_table",
+    "end": "0x10000e028",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getObjectType",
+    "size": 12
+  },
+  {
+    "address": "0x10000e028",
+    "confidence": "runtime_table",
+    "end": "0x10000e034",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getOpaqueTypeConformance",
+    "size": 12
+  },
+  {
+    "address": "0x10000e034",
+    "confidence": "runtime_table",
+    "end": "0x10000e040",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getTypeByMangledNameInContext",
+    "size": 12
+  },
+  {
+    "address": "0x10000e040",
+    "confidence": "runtime_table",
+    "end": "0x10000e04c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getTypeByMangledNameInContextInMetadataState",
+    "size": 12
+  },
+  {
+    "address": "0x10000e04c",
+    "confidence": "runtime_table",
+    "end": "0x10000e058",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_getWitnessTable",
+    "size": 12
+  },
+  {
+    "address": "0x10000e058",
+    "confidence": "runtime_table",
+    "end": "0x10000e064",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_initStackObject",
+    "size": 12
+  },
+  {
+    "address": "0x10000e064",
+    "confidence": "runtime_table",
+    "end": "0x10000e070",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_initStaticObject",
+    "size": 12
+  },
+  {
+    "address": "0x10000e070",
+    "confidence": "runtime_table",
+    "end": "0x10000e07c",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_once",
+    "size": 12
+  },
+  {
+    "address": "0x10000e07c",
+    "confidence": "runtime_table",
+    "end": "0x10000e088",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_release",
+    "size": 12
+  },
+  {
+    "address": "0x10000e088",
+    "confidence": "runtime_table",
+    "end": "0x10000e094",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_retain",
+    "size": 12
+  },
+  {
+    "address": "0x10000e094",
+    "confidence": "runtime_table",
+    "end": "0x10000e0a0",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_setDeallocating",
+    "size": 12
+  },
+  {
+    "address": "0x10000e0a0",
+    "confidence": "runtime_table",
+    "end": "0x10000e0ac",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_slowAlloc",
+    "size": 12
+  },
+  {
+    "address": "0x10000e0ac",
+    "confidence": "runtime_table",
+    "end": "0x10000e0b8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_swift_task_alloc",
+    "size": 12
+  },
+  {
+    "address": "0x10000e0b8",
+    "confidence": "runtime_table",
+    "end": "0x10000e0c4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_swift_task_dealloc",
+    "size": 12
+  },
+  {
+    "address": "0x10000e0c4",
+    "confidence": "runtime_table",
+    "end": "0x10000e0d0",
+    "evidence": [
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswift_Concurrency.dylib",
+    "name": "_swift_task_switch",
+    "size": 12
+  },
+  {
+    "address": "0x10000e0d0",
+    "confidence": "runtime_table",
+    "end": "0x10000e0dc",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_unknownObjectRelease",
+    "size": 12
+  },
+  {
+    "address": "0x10000e0dc",
+    "confidence": "runtime_table",
+    "end": "0x10000e0e8",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_unknownObjectRetain",
+    "size": 12
+  },
+  {
+    "address": "0x10000e0e8",
+    "confidence": "runtime_table",
+    "end": "0x10000e0f4",
+    "evidence": [
+      "direct_call",
+      "import_thunk"
+    ],
+    "extent": "next_start",
+    "import_thunk": true,
+    "library": "/usr/lib/swift/libswiftCore.dylib",
+    "name": "_swift_willThrow",
+    "size": 12
+  }
+]
